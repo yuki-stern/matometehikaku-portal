@@ -41,3 +41,39 @@ form{display:flex;flex-wrap:wrap;gap:.6rem;align-items:end}input{font-size:16px}
  dl{grid-template-columns:1fr}main{padding:.8rem .6rem 2.5rem}
 }
 img{max-width:100%;height:auto}
+
+/* 全9サイト回遊導線（ポータルバー/パンくず/関連フロア/フッターサイトマップ） */
+.portal-bar{background:#0f2942;color:#cbd5e1;font-size:.82rem}
+.portal-bar-inner{max-width:1120px;margin:auto;display:flex;flex-wrap:nowrap;gap:.25rem;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;padding:.45rem .6rem}
+.portal-bar-link{color:#cbd5e1;text-decoration:none;font-weight:700;white-space:nowrap;padding:.3rem .6rem;border-radius:999px}
+.portal-bar-link:hover{background:#1e4976;color:#fff}
+.portal-bar-link.is-active{background:#f08300;color:#fff;font-weight:900}
+.breadcrumb{max-width:1120px;margin:auto;padding:.55rem .8rem 0;font-size:.85rem;color:#64748b}
+.breadcrumb ol{list-style:none;display:flex;flex-wrap:wrap;gap:.3rem;margin:0;padding:0}
+.breadcrumb li+li::before{content:"＞";margin-right:.3rem;color:#94a3b8}
+.breadcrumb a{color:#005bac;text-decoration:none;font-weight:700}
+.breadcrumb a:hover{text-decoration:underline}
+.related-floors{max-width:1080px;margin:1.6rem auto;padding:0 .8rem}
+.related-floors h2{font-size:1.15rem;color:#003d73;margin:0 0 .7rem}
+.related-floor-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:.8rem}
+.related-floor-card{background:#fff;border:1px solid #d3dde8;border-top:4px solid #f08300;border-radius:8px;padding:1rem}
+.related-floor-card h3{margin:0 0 .35rem;font-size:1rem;color:#003d73}
+.related-floor-card p{margin:0 0 .7rem;color:#3c4a5a;font-size:.92rem}
+.related-floor-link{font-weight:900;color:#005bac;text-decoration:none}
+.related-floor-link:hover{text-decoration:underline}
+.footer-sitemap{max-width:1080px;margin:0 auto .9rem;text-align:left}
+.footer-sitemap-title{font-weight:900;color:#003d73;margin:0 0 .45rem}
+.footer-sitemap-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:.3rem .9rem}
+.footer-sitemap-links a{color:#334155;text-decoration:none;font-size:.9rem}
+.footer-sitemap-links a:hover{text-decoration:underline}
+.footer-info{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:center;margin-bottom:.7rem}
+.price{font-size:1.3rem}
+.cost-notes{margin:.35rem 0;padding:.55rem .65rem;background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;color:#7c2d12;font-size:.82rem;line-height:1.55;text-align:left}
+@media(max-width:480px){.portal-bar-inner{padding:.4rem .45rem}.portal-bar-link{padding:.28rem .5rem;font-size:.8rem}.related-floors{padding:0 .6rem}}
+
+.band-nav{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;background:#fff;border:1px solid #cfd9e4;border-radius:8px;padding:.7rem .8rem;margin-bottom:.8rem;font-weight:800;color:#003d73}
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{border:1px solid #dbe3ec;padding:.55rem .65rem;text-align:left;vertical-align:top}
+thead th{background:#e8f0fe;color:#003d73}
+td.cost-cell{background:#fff7e6;font-weight:700}
