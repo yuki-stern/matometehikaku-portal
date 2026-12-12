@@ -36,3 +36,8 @@
 ## 2026-12-12 search.js .rank参照エラー修正
 - 丸数字.rank削除後もsearch.js render()に残っていた `c.querySelector('.rank').textContent=i+1` を削除（null参照で初期描画が止まる不具合）。
 - 動作確認（DOMスタブ実測）：初期「9件を表示中（全9件）」全9カード表示、ジャンル絞り込み（買い物=2件）、キーワード検索（GPU=1件）、並び替え（料金安い/高い・名前・ジャンル）、人気タグ6件（各1件）、リセット（9件復帰）すべて例外なし。
+
+## 2026-12-12 スマホ/PC縦折れ修正
+- 症状：カード本文が左端で1文字ずつ縦折れし右側空白（スマホ・PC両方）。
+- 原因：.rank削除でHTMLは2子要素化したが、CSSはCache-Control max-age=14400で端末に旧CSS（丸数字用の細い第1列グリッド）が残り、.cmp-mainが細い第1列に入っていた。本番CSS/HTML自体はローカルと一致・rank残存0を実測。
+- 修正：全5ページのstyle.css/search.js参照へ ?v=20261212-3 キャッシュバスター付与。CSS末尾に明示配置（desktop: main=列1 minmax(0,1fr)/side=列2、mobile640px以下: カードblock・main/side幅100%・sideはminmax(0,1fr) auto）、word-break:normal、hidden表示noneを追記。
