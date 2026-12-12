@@ -71,7 +71,6 @@ img{max-width:100%;height:auto}
 .cost-notes{margin:.35rem 0;padding:.55rem .65rem;background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;color:#7c2d12;font-size:.82rem;line-height:1.55;text-align:left}
 @media(max-width:480px){.portal-bar-inner{padding:.4rem .45rem}.portal-bar-link{padding:.28rem .5rem;font-size:.8rem}.related-floors{padding:0 .6rem}}
 
-.band-nav{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;background:#fff;border:1px solid #cfd9e4;border-radius:8px;padding:.7rem .8rem;margin-bottom:.8rem;font-weight:800;color:#003d73}
 .table-wrap{overflow-x:auto}
 table{border-collapse:collapse;width:100%;min-width:560px}
 th,td{border:1px solid #dbe3ec;padding:.55rem .65rem;text-align:left;vertical-align:top}
