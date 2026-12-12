@@ -15,3 +15,10 @@
 ## 2026-12-12 復旧＋安全再実装
 - 表示崩れのため全面アップデート（b150227〜8101cea）を撤回し、直前正常コミット 8dd95f0 の index.html/style.css/search.js へ復旧（5a08e09/0639d57/9acfe0c）。本番24042バイト・崩れ解消確認。
 - 安全再実装：既存素CSS・配色維持、追記のみ。sticky共通ナビ（既存portal-bar）、3シーン別グルーピング、人気タグチップ（既存検索#q連動）、更新日表示。モーションはJS初期化後motion-ready時のみ、CSSにopacity:0なし、below-foldのみJSで一時非表示＋2.5秒フォールバック全表示、prefers-reduced-motion対応。View Transitionsは入れていない。
+
+## 2026-12-12 ピンポイント5箇所修正
+- 上部portal-bar：クレジットカードリンクへportal-bar-link付与、横スクロール（nowrap・flex none・スクロールバー非表示）で全カテゴリ遷移可。
+- 重複解消：「シーンで探す」scene-gridを撤去し人気タグ＋更新日のみに整理。下部「関連フロアも比べてみる」削除。
+- 全9カテゴリ統一：クレジットカード比較カード（9件目）・料金表9行目・フッターリンク追加、meta全9カテゴリ。#PR・運営表記は維持。
+- スマホカード圧縮：余白・文字詰め、支出目安とCTAを横並び、重複するprice-noteはスマホ非表示。
+- 料金表：table-wrap overflow-x auto、table min-width 720px、列min-width/nowrapで文字折れ回避。
