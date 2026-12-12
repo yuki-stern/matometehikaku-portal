@@ -14,7 +14,7 @@
     else if (sort.value === 'price-desc') rows.sort((a,b)=>(+b.dataset.priceSort)-(+a.dataset.priceSort));
     else rows.sort((a,b)=>(+a.dataset.order)-(+b.dataset.order));
     cards.forEach(c=>c.hidden=true);
-    rows.forEach((c,i)=>{ c.hidden=false; c.querySelector('.rank').textContent=i+1; list.appendChild(c); });
+    rows.forEach(c=>{ c.hidden=false; list.appendChild(c); });
     count.textContent = rows.length + '件を表示中（全' + cards.length + '件）';
     empty.hidden = rows.length !== 0;
   }
