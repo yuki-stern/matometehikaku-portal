@@ -77,3 +77,23 @@ table{border-collapse:collapse;width:100%;min-width:560px}
 th,td{border:1px solid #dbe3ec;padding:.55rem .65rem;text-align:left;vertical-align:top}
 thead th{background:#e8f0fe;color:#003d73}
 td.cost-cell{background:#fff7e6;font-weight:700}
+
+/* 2026-12-12 safe UX re-implementation (append-only, existing design respected) */
+.portal-bar{position:sticky;top:0;z-index:20}
+.scene-nav{background:#fff;border:1px solid #dbe3ec;border-radius:10px;padding:1rem 1.2rem;margin-bottom:1rem}
+.scene-nav h2{margin:0 0 .6rem;font-size:1.1rem;color:#003d73}
+.scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.7rem}
+.scene-card{border:1px solid #d3dde8;border-radius:8px;padding:.7rem .9rem}
+.scene-card h3{margin:0 0 .4rem;font-size:.95rem;color:#003d73}
+.scene-card a{display:inline-block;margin:.15rem .3rem .15rem 0;padding:.25rem .6rem;border:1px solid #b9cbdd;border-radius:999px;color:#005bac;text-decoration:none;font-size:.85rem;font-weight:700;background:#f2f7fc}
+.scene-card a:hover{background:#e3eef9}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0 0}
+.tag-chip{border:1px solid #f08300;color:#b35c00;background:#fff7e6;border-radius:999px;padding:.3rem .7rem;font-size:.85rem;font-weight:700;cursor:pointer}
+.tag-chip:hover{background:#ffe9c4}
+.updated{margin:.6rem 0 0;color:#5b6b7c;font-size:.82rem}
+html.motion-ready .cmp-card,html.motion-ready .scene-card{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+html.motion-ready .cmp-card:hover,html.motion-ready .scene-card:hover{transform:translateY(-4px);box-shadow:0 6px 18px #005bac22}
+@media (prefers-reduced-motion: reduce){
+  html.motion-ready .cmp-card,html.motion-ready .scene-card{transition:none}
+  html.motion-ready .cmp-card:hover,html.motion-ready .scene-card:hover{transform:none}
+}
