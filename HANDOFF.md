@@ -11,3 +11,7 @@
 
 ## 2026-12-12 ポータル全面アップデート
 - 静的HTMLのためAstro ClientRouter相当はCSS `@view-transition` で代替。横断検索サジェスト、人気タグ、更新日、3シーン、注目ピックアップ、クレカカード追加（9カテゴリ）、sticky共通ナビ、fade-upスタガー、hover浮上、CTAシマー、IntersectionObserver、カウントアップ、prefers-reduced-motion対応。
+
+## 2026-12-12 復旧＋安全再実装
+- 表示崩れのため全面アップデート（b150227〜8101cea）を撤回し、直前正常コミット 8dd95f0 の index.html/style.css/search.js へ復旧（5a08e09/0639d57/9acfe0c）。本番24042バイト・崩れ解消確認。
+- 安全再実装：既存素CSS・配色維持、追記のみ。sticky共通ナビ（既存portal-bar）、3シーン別グルーピング、人気タグチップ（既存検索#q連動）、更新日表示。モーションはJS初期化後motion-ready時のみ、CSSにopacity:0なし、below-foldのみJSで一時非表示＋2.5秒フォールバック全表示、prefers-reduced-motion対応。View Transitionsは入れていない。
