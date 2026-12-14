@@ -1,16 +1,47 @@
 <!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>総合トップ｜まとめて比較（コスト比較ラボ）</title><meta name="description" content="全9カテゴリの比較サイトを束ねる総合ポータル。絞り込み・並び替え・検索でカテゴリを探せます。">
 <link rel="canonical" href="https://matometehikaku.com/"><meta property="og:title" content="総合トップ"><meta property="og:type" content="website">
-<link rel="stylesheet" href="/assets/css/style.css?v=20261212-3"></head><body>
+<link rel="stylesheet" href="/assets/css/style.css?v=20261212-3">
+<style>
+  .hub-start{padding:.65rem .8rem;margin-bottom:.65rem}
+  .hub-title{display:flex;align-items:baseline;gap:0 .75rem;flex-wrap:wrap;font-size:.85rem}
+  .hub-start h2{margin:0 0 .5rem;font-size:1rem;line-height:1.5}
+  .hub-start nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem}
+  .hub-start a{display:grid;align-content:center;min-height:44px;padding:.35rem .15rem;background:#fff;color:#003d73;border-radius:6px;text-align:center;font-size:.85rem;line-height:1.45;text-decoration:underline;text-underline-offset:.15em}
+  .hub-start strong{font-size:.95rem}
+  .hub-start a:hover{background:#e8f0fe}
+  .hub-start a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+  .hub-start + .scene-nav{margin-bottom:.65rem}
+  .hub-start + .scene-nav .tag-row{margin-top:.4rem}
+  .tools #q{min-height:44px}
+  @media(max-width:360px){
+    .hub-start + .scene-nav .tag-chip{padding-inline:.3rem}
+    .hub-start + .scene-nav .updated{margin-top:.25rem}
+    .hub-start + .scene-nav{padding-block:.5rem}
+  }
+</style>
+<noscript><style>
+  .hub-start + .scene-nav h2,.hub-start + .scene-nav .tag-row,.tools label,.tools button,.tools #count{display:none}
+  .tools{position:static}
+</style></noscript>
+</head><body>
 <div class="pr">#PR 本サイトはアフィリエイトプログラムに参加しています。掲載内容は広告を含む場合があります。</div><nav class="portal-bar" aria-label="まとめて比較 全サイト"><div class="portal-bar-inner"><a class="portal-bar-link is-active" href="https://matometehikaku.com/" aria-current="page">総合</a><a class="portal-bar-link" href="https://toy.matometehikaku.com/">おもちゃ</a><a class="portal-bar-link" href="https://pc.matometehikaku.com/">PCパーツ</a><a class="portal-bar-link" href="https://subsc.matometehikaku.com/">サブスク</a><a class="portal-bar-link" href="https://hikari.matometehikaku.com/">光回線</a><a class="portal-bar-link" href="https://ai.matometehikaku.com/">AIツール</a><a class="portal-bar-link" href="https://life.matometehikaku.com/">水回り・鍵</a><a class="portal-bar-link" href="https://reform.matometehikaku.com/">リフォーム</a><a class="portal-bar-link" href="https://school.matometehikaku.com/">スキルスクール</a> <a class="portal-bar-link" href="https://card.matometehikaku.com/">クレジットカード</a></div></nav>
 <header><a class="logo" href="/">まとめて比較<span>コスト比較ラボ</span></a></header>
 <nav class="local" aria-label="このサイト内"><a href="/">総合トップ</a><a href="/about/">当サイトについて</a><a href="/operator/">運営者情報</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a></nav><main>
-<section class="hero"><h1>まとめて比較</h1><p>気になるカテゴリを、まとめて比べて選べる総合ポータルです。まずはカテゴリを絞り込んで、比較サイトへ進んでください。</p></section>
+<section class="hero hub-start">
+  <div class="hub-title"><h1>まとめて比較</h1><span>全9カテゴリ</span></div>
+  <h2 id="move-work">引っ越し先で在宅ワークを始めるなら</h2>
+  <nav aria-labelledby="move-work">
+    <a href="https://hikari.matometehikaku.com/guide/moving-internet/"><strong>光回線</strong>移転と新規</a>
+    <a href="https://reform.matometehikaku.com/guide/interior/"><strong>壁紙・床</strong>工期の目安</a>
+    <a href="https://pc.matometehikaku.com/guide/choosing/"><strong>PCモニター</strong>映像端子</a>
+  </nav>
+</section>
 <section class="scene-nav" aria-label="人気タグ"><h2>人気タグから探す</h2><p class="tag-row" aria-label="人気タグ"><button type="button" class="tag-chip" data-tag="PCパーツ">#PCパーツ最安値</button><button type="button" class="tag-chip" data-tag="おもちゃ">#玩具在庫</button><button type="button" class="tag-chip" data-tag="サブスク">#サブスク節約</button><button type="button" class="tag-chip" data-tag="クレジットカード">#クレカ比較</button><button type="button" class="tag-chip" data-tag="光回線">#光回線</button><button type="button" class="tag-chip" data-tag="水回り">#緊急トラブル</button></p><p class="updated">最終データ更新日：2026年12月12日</p></section>
 <section aria-label="カテゴリ一覧">
 <div class="tools" role="search">
-<label>ジャンルで絞り込む<select id="filter"><option value="">すべて</option><option value="買い物">買い物</option><option value="サービス">サービス</option><option value="暮らし">暮らし</option><option value="学び">学び</option></select></label>
 <label>キーワード検索<input id="q" type="search" placeholder="例：光回線、AI、GPU" autocomplete="off"></label>
+<label>ジャンルで絞り込む<select id="filter"><option value="">すべて</option><option value="買い物">買い物</option><option value="サービス">サービス</option><option value="暮らし">暮らし</option><option value="学び">学び</option></select></label>
 <label>並び替え<select id="sort"><option value="order">おすすめ順</option><option value="name">名前順</option><option value="group">ジャンル順</option><option value="price-asc">料金が安い順（支出規模の目安）</option><option value="price-desc">料金が高い順（支出規模の目安）</option></select></label>
 <button type="button" id="reset" class="btn-ghost">リセット</button>
 <p id="count" aria-live="polite"></p><p class="price-note">料金は公式確認時点（2026年12月）の目安・一例です。料金順は比較対象の支出規模の目安です（月額制は月額、購入・工事は1回あたり）。単純な安さの順位ではなく、プラン・条件・時期で変動するため、最新料金は各フロア・公式でご確認ください。</p>
