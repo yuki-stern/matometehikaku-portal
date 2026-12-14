@@ -12,7 +12,7 @@ section{margin-bottom:1.4rem}.note,.panel{background:#fff;border:1px solid #dbe3
 .tools label{display:flex;flex-direction:column;gap:.25rem;font-size:.82rem;font-weight:800;color:#334155;flex:1 1 150px;min-width:0}
 .tools input,.tools select{width:100%;min-width:0;padding:.6rem .55rem;border:1px solid #9fb3c8;border-radius:6px;font-size:16px;background:#fff;color:#222}
 #count{margin:0;font-weight:800;color:#003d73;flex:1 1 100%}
-.btn{background:#f08300;color:#fff!important;border:0;border-radius:6px;padding:.7rem 1.1rem;text-decoration:none;display:inline-block;cursor:pointer;font-weight:900;text-align:center;box-shadow:0 2px 0 #b95f00}
+.btn{background:#ac5200;color:#fff!important;border:0;border-radius:6px;padding:.7rem 1.1rem;text-decoration:none;display:inline-block;cursor:pointer;font-weight:900;text-align:center;box-shadow:0 2px 0 #b95f00}
 .btn:hover{filter:brightness(1.05)}.btn.sub2{background:#005bac;box-shadow:0 2px 0 #003d73}
 .btn-ghost{background:#fff;color:#334155;border:1px solid #9fb3c8;border-radius:6px;padding:.62rem 1rem;cursor:pointer;font-weight:800}
 .cmp-list{display:flex;flex-direction:column;gap:.7rem}
