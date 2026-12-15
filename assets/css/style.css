@@ -97,7 +97,7 @@ html.motion-ready .cmp-card:hover,html.motion-ready .scene-card:hover{transform:
 }
 
 /* 2026-12-12 pinpoint fixes: nav scroll / compact cards / table scroll */
-.portal-bar-inner{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}
+.portal-bar-inner{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;scroll-padding-inline:min(10rem,45%)}
 .portal-bar-inner::-webkit-scrollbar{display:none}
 .portal-bar-link{flex:0 0 auto;white-space:nowrap}
 .scene-nav{padding:.8rem 1rem}
